@@ -1,0 +1,3 @@
+Model,BatteryCapacity(kWh),CurrentCharge(%),Consumption(kWh/100km),EnergyNeeded(kWh),ChargingCost($)
+Tesla Model 3,75,0,30,0,15,0,37,50,12,00
+Ford Mustang Mach-E,88,0,45,0,18,0,45,00,14,40
